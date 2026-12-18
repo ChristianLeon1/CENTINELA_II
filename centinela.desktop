@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=Centinela II
+GenericName=Estación Terrena
+Comment=Estación Terrena CENTINELA II - Telemetría Orbital Aerospace
+Exec="/home/enigma/Documentos/ORBITAL/CENTINELA_II/build/centinela"
+Path=/home/enigma/Documentos/ORBITAL/CENTINELA_II
+Icon=/home/enigma/Documentos/ORBITAL/CENTINELA_II/assets/images/logo.png
+Terminal=false
+StartupNotify=true
+StartupWMClass=centinela
+Categories=Science;Engineering;
+Keywords=telemetria;cansat;serial;gps;
+Actions=Ventana;Vulkan;
+
+[Desktop Action Ventana]
+Name=Abrir en ventana (sin pantalla completa)
+Exec="/home/enigma/Documentos/ORBITAL/CENTINELA_II/build/centinela" --ventana
+
+[Desktop Action Vulkan]
+Name=Abrir con Vulkan
+Exec="/home/enigma/Documentos/ORBITAL/CENTINELA_II/build/centinela" --vulkan

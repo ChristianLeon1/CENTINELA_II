@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=Centinela II
+GenericName=Estación Terrena
+Comment=Estación Terrena CENTINELA II - Telemetría Orbital Aerospace
+Exec="@CENTINELA_EXE@"
+Path=@CENTINELA_BASE_DIR@
+Icon=@CENTINELA_ICON@
+Terminal=false
+StartupNotify=true
+StartupWMClass=centinela
+Categories=Science;Engineering;
+Keywords=telemetria;cansat;serial;gps;
+Actions=Ventana;Vulkan;
+
+[Desktop Action Ventana]
+Name=Abrir en ventana (sin pantalla completa)
+Exec="@CENTINELA_EXE@" --ventana
+
+[Desktop Action Vulkan]
+Name=Abrir con Vulkan
+Exec="@CENTINELA_EXE@" --vulkan
