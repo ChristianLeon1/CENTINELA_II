@@ -1,0 +1,48 @@
+# --- Compilación ---
+build/
+build-*/
+*.user
+CMakeLists.txt.user*
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+*.o
+*.obj
+*.so
+*.a
+*.exe
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Datos de ejecución (locales / sensibles) ---
+logs/
+*.log
+config_centinela.json
+mapas_satelite/
+
+# --- Telemetría: sólo se sube el CSV de simulación ---
+*.csv
+!extras/data_5_original.csv
+
+# --- Secretos ---
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets*.json
+credentials*.json
+
+# --- Editor / sistema ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
